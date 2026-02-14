@@ -100,8 +100,8 @@
 ### 3.1 Backend
 **Framework**: FastAPI, Uvicorn, Pydantic  
 **AI/ML**: PyTorch, Transformers, Faster-Whisper, Spacy (en_core_web_sm)  
-**Audio**: Librosa, SoundFile, NumPy, FFmpeg  
-**Optional**: Boto3 (AWS Bedrock), Firebase Admin
+**Audio**: Librosa, SoundFile, NumPy, FFmpeg, claude API
+**Questions**: Boto3 (AWS Bedrock), Firebase Admin
 
 ### 3.2 Frontend
 **Core**: React 18, TypeScript, Vite  
@@ -112,7 +112,6 @@
 ### 3.3 External Services
 - **AWS Bedrock**: Resume parsing (Claude 3.5 Sonnet)
 - **Firebase Firestore**: Question/session storage
-- **Supabase**: Authentication (optional)
 
 ### 3.4 System Requirements
 **Development**: 8GB RAM, 10GB storage, Python 3.9+, Node.js 16+  
@@ -163,39 +162,6 @@
 - **E2E**: Playwright/Cypress (future)
 - **Performance**: Load testing with Locust/k6
 
----
 
-## 6. Deployment
 
-### 6.1 Development
-- **Backend**: Uvicorn dev server (port 8000, hot reload)
-- **Frontend**: Vite dev server (port 5173, HMR)
 
-### 6.2 Production
-- **Backend**: Docker, Gunicorn + Uvicorn workers, Nginx reverse proxy
-- **Frontend**: Static hosting (Vercel, Netlify, AWS S3 + CloudFront)
-- **Cloud**: AWS, GCP, Azure support
-
----
-
-## 7. Future Enhancements
-
-### Features
-- Video analysis (body language, eye contact, facial expressions)
-- Multi-language support (Spanish, Hindi, etc.)
-- Real-time streaming evaluation
-- Performance tracking dashboard
-- Mobile applications (iOS, Android)
-- Team interview simulation
-
-### Technical
-- GPU acceleration
-- Advanced caching
-- ATS system integration
-- Enhanced analytics
-
----
-
-## Document Control
-
-**Version**: 1.0 | **Date**: 2026-02-14 | **Status**: Active | **Next Review**: 2026-03-14

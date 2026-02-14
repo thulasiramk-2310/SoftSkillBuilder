@@ -1,5 +1,5 @@
 # System Design Document
-**AI Soft Skills Interview Coach** | Competition Edition
+**AI Soft Skills Interview Coach** 
 
 ---
 
@@ -333,7 +333,7 @@ Output: {transcript, cs_score, tcs_score, final_score, feedback}
 **Backend:** FastAPI, PyTorch, Faster-Whisper, Spacy, Librosa  
 **Frontend:** React 18, TypeScript, Shadcn/ui, Tailwind  
 **AI Models:** Whisper (transcription), DistilBERT (sentiment), Local LLM (evaluation)  
-**Optional:** AWS Bedrock (Claude 3.5), Firebase Firestore
+**Questions:** AWS Bedrock (Claude 3.5), Firebase Firestore
 
 ---
 
